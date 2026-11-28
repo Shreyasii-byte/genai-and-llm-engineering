@@ -1,7 +1,7 @@
 
 # LLM Fundamentals 🤖
 
-## 📌 Overview
+## 📌 Overview:
 
 This project explores the fundamentals of Large Language Models (LLMs) through practical implementations using Python and the Hugging Face Inference API.
 
