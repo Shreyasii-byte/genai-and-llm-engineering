@@ -27,7 +27,7 @@ The notebook demonstrates how to interact with LLMs, design effective prompts, g
 | Structured Outputs | Generating machine-readable JSON |
 | LLM Evaluation | Testing and analysing model responses |
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack:
 
 - Python
 - Hugging Face Inference API
