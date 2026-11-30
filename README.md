@@ -54,7 +54,7 @@ The notebook demonstrates how to interact with LLMs, design effective prompts, g
 6. Generating structured JSON responses.
 7. Performing basic keyword-based response evaluation.
 
-## 📊 Key Learning Outcomes
+## 📊 Key Learning Outcomes:
 
 - Understand how to communicate with LLMs through APIs.
 - Design prompts for different use cases.
