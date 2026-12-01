@@ -44,7 +44,7 @@ The notebook demonstrates how to interact with LLMs, design effective prompts, g
 └── llm_fundamentals.ipynb
 ```
 
-## ⚙️ Practical Implementations
+## ⚙️ Practical Implementations:
 
 1. Connecting to an LLM through an inference API.
 2. Building reusable LLM interaction functions.
