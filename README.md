@@ -1,5 +1,5 @@
 
-# LLM Fundamentals 🤖
+# LLM Fundamentals 
 
 ## 📌 Overview:
 
