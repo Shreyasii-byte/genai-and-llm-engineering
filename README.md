@@ -62,7 +62,7 @@ The notebook demonstrates how to interact with LLMs, design effective prompts, g
 - Understand basic approaches to evaluating LLM responses.
 - Build a foundation for developing RAG applications and AI agents.
 
-## 🔮 Next Steps
+## 🔮 Next Steps:
 
 - Text embeddings and semantic similarity
 - Vector databases
